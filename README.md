@@ -2,6 +2,11 @@
 
 An AI companion for UPI payment problems. Hackathon prototype for the Paytm Build for India AI Hackathon (Gurugram), Team UPI Saathi, Payments theme.
 
+## Live demo
+
+https://rahul-verma28.github.io/upi-saathi/
+
+
 ## What it does
 
 - Shows synthetic UPI transactions in three states: failed, pending and success.
